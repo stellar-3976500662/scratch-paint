@@ -1,3 +1,20 @@
+> **This repository is the StartEditor fork of TurboWarp's `scratch-paint`.**
+>
+> StartEditor is a Scratch mod built on TurboWarp. This fork carries StartEditor's
+> changes to the costume editor.
+>
+> It is consumed by [`StartEditor`](https://github.com/stellar-3976500662/StartEditor) as a git submodule.
+>
+> | | |
+> | --- | --- |
+> | Upstream | https://github.com/TurboWarp/scratch-paint |
+> | License | GPL-3.0 (unchanged from upstream) |
+> | Changes | on top of upstream, kept minimal and reviewable |
+>
+> Everything below is the upstream README, kept as-is.
+
+---
+
 # TurboWarp/scratch-paint
 
 Modified version of scratch-paint for TurboWarp
